@@ -3,7 +3,7 @@
 
 package:
   name: r-spatialtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3c482c0da57fab34f26c786798a57f35d920b98fe4e51a562d4184f66e043cd
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
